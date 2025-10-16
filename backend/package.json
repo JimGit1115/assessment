@@ -1,0 +1,13 @@
+
+{
+  "name": "website-visit-tracker-backend",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.17.1",
+    "redis": "^3.1.2",
+    "jest": "^27.0.6",
+    "supertest": "^6.1.6",
+    "cors": "^2.8.5",
+    "helmet": "^4.6.0"
+  }
+}
